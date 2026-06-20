@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/exec_plan.py\" check \"$CLAUDE_PROJECT_DIR/docs/Project_Analysis.xlsx\" \"$CLAUDE_PROJECT_DIR/docs/execution_plan.yaml\""
+          }
+        ]
+      }
+    ]
+  }
+}
